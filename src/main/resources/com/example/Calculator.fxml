@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="540.0" prefWidth="400.0" spacing="18" style="-fx-background-color: #FFDEB0;" stylesheets="@calculator.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.Controller">
+
+   <styleClass>
+      <String fx:value="glass-root" />
+   </styleClass>
+
+   <padding>
+      <Insets bottom="24" left="24" right="24" top="24" />
+   </padding>
+
+   <children>
+
+      <TextField fx:id="txt_result" alignment="CENTER_RIGHT" editable="false" prefHeight="105" style="-fx-background-radius: 30;" text="0">
+         <styleClass>
+            <String fx:value="glass-display" />
+         </styleClass>
+         <font>
+            <Font name="Arial Bold" size="44" />
+         </font>
+         <padding>
+            <Insets bottom="10" left="22" right="22" top="10" />
+         </padding>
+      </TextField>
+
+      <GridPane hgap="12" vgap="12">
+
+         <columnConstraints>
+            <ColumnConstraints prefWidth="64" />
+            <ColumnConstraints prefWidth="64" />
+            <ColumnConstraints prefWidth="64" />
+            <ColumnConstraints prefWidth="64" />
+            <ColumnConstraints prefWidth="64" />
+         </columnConstraints>
+
+         <rowConstraints>
+            <RowConstraints prefHeight="64" />
+            <RowConstraints prefHeight="64" />
+            <RowConstraints prefHeight="64" />
+            <RowConstraints prefHeight="64" />
+            <RowConstraints prefHeight="64" />
+         </rowConstraints>
+
+         <children>
+
+            <Button onAction="#onDeleteClick" prefHeight="64" prefWidth="66.0" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="DEL">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="danger-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onClearClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="C" GridPane.columnIndex="1">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="clear-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onPlusMinusClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="+/-" GridPane.columnIndex="2">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="function-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onDegreeClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="x²" GridPane.columnIndex="3">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="function-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onRootClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="√" GridPane.columnIndex="4">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="function-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onNumberClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="7" GridPane.rowIndex="1">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="number-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onNumberClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="8" GridPane.columnIndex="1" GridPane.rowIndex="1">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="number-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onNumberClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="9" GridPane.columnIndex="2" GridPane.rowIndex="1">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="number-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onBracketClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="(" GridPane.columnIndex="3" GridPane.rowIndex="1">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="function-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onBracketClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text=")" GridPane.columnIndex="4" GridPane.rowIndex="1">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="function-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onNumberClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="4" GridPane.rowIndex="2">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="number-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onNumberClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="5" GridPane.columnIndex="1" GridPane.rowIndex="2">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="number-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onNumberClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="6" GridPane.columnIndex="2" GridPane.rowIndex="2">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="number-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onOperatorClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="×" GridPane.columnIndex="3" GridPane.rowIndex="2">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="operator-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onOperatorClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="÷" GridPane.columnIndex="4" GridPane.rowIndex="2">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="operator-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onNumberClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="1" GridPane.columnIndex="0" GridPane.rowIndex="3">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="number-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onNumberClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="2" GridPane.columnIndex="1" GridPane.rowIndex="3">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="number-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onNumberClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="3" GridPane.columnIndex="2" GridPane.rowIndex="3">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="number-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onOperatorClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="+" GridPane.columnIndex="3" GridPane.rowIndex="3">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="operator-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onOperatorClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="-" GridPane.columnIndex="4" GridPane.rowIndex="3">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="operator-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onNumberClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="0" GridPane.columnIndex="1" GridPane.rowIndex="4">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="number-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onNumberClick" prefHeight="64" prefWidth="64" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="." GridPane.columnIndex="2" GridPane.rowIndex="4">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="number-btn" /></styleClass>
+            </Button>
+
+            <Button onAction="#onEqualClick" prefHeight="64" prefWidth="134.0" style="-fx-background-radius: 30; -fx-background-color: #d8b00b;" text="=" GridPane.columnIndex="3" GridPane.columnSpan="3" GridPane.rowIndex="4">
+               <styleClass><String fx:value="glass-btn" /><String fx:value="equal-btn" /></styleClass>
+            </Button>
+
+         </children>
+      </GridPane>
+   </children>
+</VBox>
